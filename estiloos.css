@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.block-container {
+    padding-top: 1.5rem;
+    padding-bottom: 2.5rem;
+    max-width: 1280px;
+}
+
+/* Encabezado principal */
+.rain-header {
+    background: linear-gradient(135deg, #0F172A 0%, #1E3A5F 60%, #0D6E6E 100%);
+    color: #F8FAFC;
+    padding: 1.6rem 2rem;
+    border-radius: 16px;
+    margin-bottom: 1.25rem;
+    box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.18);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.rain-header .badge-ubigeo {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    color: #E2E8F0;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    padding: 0.25rem 0.7rem;
+    border-radius: 999px;
+    margin-bottom: 0.45rem;
+}
+
+.rain-header h1 {
+    margin: 0;
+    font-size: 1.85rem;
+    font-weight: 700;
+    color: #FFFFFF;
+    line-height: 1.2;
+}
+
+.rain-header p.subtitle {
+    margin: 0.35rem 0 0 0;
+    color: #CBD5E1;
+    font-size: 0.95rem;
+}
+
+/* Tarjetas de estado de alerta */
+.alert-card {
+    padding: 1.25rem 1.5rem;
+    border-radius: 14px;
+    border-left: 6px solid;
+    margin: 0.75rem 0 1.25rem 0;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+}
+
+.alert-card h3 {
+    margin: 0 0 0.35rem 0;
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+.alert-card p {
+    margin: 0;
+    font-size: 0.93rem;
+    line-height: 1.45;
+}
+
+.alert-naranja_roja {
+    background-color: #FEF2F2;
+    border-color: #DC2626;
+    color: #7F1D1D;
+}
+
+.alert-amarilla {
+    background-color: #FFFBEB;
+    border-color: #D97706;
+    color: #78350F;
+}
+
+.alert-normal {
+    background-color: #F0FDF4;
+    border-color: #16A34A;
+    color: #14532D;
+}
+
+/* Tarjetas métricas de Streamlit */
+[data-testid="stMetric"] {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    padding: 0.9rem 1.1rem;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);
+}
+
+[data-testid="stMetricLabel"] {
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: #475569;
+}
+
+[data-testid="stMetricValue"] {
+    font-size: 1.65rem;
+    font-weight: 700;
+    color: #0F172A;
+}
+
+/* Pestañas más limpias */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 0.5rem;
+    border-bottom: 1px solid #E2E8F0;
+    padding-bottom: 0.25rem;
+}
+
+.stTabs [data-baseweb="tab"] {
+    border-radius: 8px 8px 0 0;
+    padding: 0.55rem 1.1rem;
+    font-weight: 600;
+}   

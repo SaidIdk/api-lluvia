@@ -1,0 +1,406 @@
+{
+  "modelo": "Regresión logística",
+  "variante": "Lluvia de 1, 3 y 7 días y estacionalidad anual",
+  "objetivo": "hubo_reporte",
+  "entrenamiento": {
+    "inicio": "2020-01-08",
+    "fin": "2023-12-31",
+    "dias": 1454,
+    "dias_con_reporte": 68
+  },
+  "prueba": {
+    "inicio": "2024-01-01",
+    "fin": "2025-12-31",
+    "dias": 731,
+    "dias_con_reporte": 60
+  },
+  "ap_modelo": 0.25684695084213427,
+  "ap_original": 0.20949595002442623,
+  "ap_estacional": 0.24460829064912246,
+  "ap_referencia": 0.08207934336525308,
+  "ap_por_anio": {
+    "2024": {
+      "modelo": 0.2178780758762493,
+      "original": 0.17761508278709576,
+      "estacional": 0.17514781639565907,
+      "referencia": 0.07650273224043716
+    },
+    "2025": {
+      "modelo": 0.3280540231475043,
+      "original": 0.28316888542115165,
+      "estacional": 0.37549921057165336,
+      "referencia": 0.08767123287671233
+    }
+  },
+  "prioridad_10_pct": {
+    "dias_priorizados": 74,
+    "dias_con_reporte": 22,
+    "precision": 0.2972972972972973,
+    "recobrado": 0.36666666666666664
+  },
+  "validacion_anual": [
+    {
+      "nombre": "Lluvia de 1, 3 y 7 días y estacionalidad anual",
+      "variables": [
+        "precipitacion_previa_1d_mm",
+        "precipitacion_previa_3d_mm",
+        "precipitacion_dias_4_a_7_mm",
+        "seno_anual",
+        "coseno_anual"
+      ],
+      "C": 0.1,
+      "ap_por_anio": {
+        "2021": 0.1914793529518743,
+        "2022": 0.015180265654648957,
+        "2023": 0.2456413843520011
+      },
+      "ap_media": 0.1507670009861748
+    },
+    {
+      "nombre": "Lluvia de 3 y 7 días y estacionalidad anual",
+      "variables": [
+        "precipitacion_previa_3d_mm",
+        "precipitacion_dias_4_a_7_mm",
+        "seno_anual",
+        "coseno_anual"
+      ],
+      "C": 0.1,
+      "ap_por_anio": {
+        "2021": 0.21720033460144855,
+        "2022": 0.014770023790642347,
+        "2023": 0.19088322282037515
+      },
+      "ap_media": 0.14095119373748868
+    },
+    {
+      "nombre": "Lluvia de 3 días, logaritmo de 7 días y estacionalidad anual",
+      "variables": [
+        "precipitacion_previa_3d_mm",
+        "log_precipitacion_previa_7d",
+        "seno_anual",
+        "coseno_anual"
+      ],
+      "C": 0.1,
+      "ap_por_anio": {
+        "2021": 0.17685492017846818,
+        "2022": 0.014786967418546366,
+        "2023": 0.21871917236090418
+      },
+      "ap_media": 0.13678701998597292
+    },
+    {
+      "nombre": "Estacionalidad anual y semestral",
+      "variables": [
+        "seno_anual",
+        "coseno_anual",
+        "seno_semestral",
+        "coseno_semestral"
+      ],
+      "C": 1,
+      "ap_por_anio": {
+        "2021": 0.15821470030496143,
+        "2022": 0.022617680826636052,
+        "2023": 0.22809902346515024
+      },
+      "ap_media": 0.1363104681989159
+    },
+    {
+      "nombre": "Lluvia de 1 y 3 días y estacionalidad anual",
+      "variables": [
+        "precipitacion_previa_1d_mm",
+        "precipitacion_previa_3d_mm",
+        "seno_anual",
+        "coseno_anual"
+      ],
+      "C": 0.1,
+      "ap_por_anio": {
+        "2021": 0.17324395827258907,
+        "2022": 0.014664943328693576,
+        "2023": 0.21022916600471456
+      },
+      "ap_media": 0.13271268920199908
+    },
+    {
+      "nombre": "Estacionalidad anual y semestral",
+      "variables": [
+        "seno_anual",
+        "coseno_anual",
+        "seno_semestral",
+        "coseno_semestral"
+      ],
+      "C": 0.1,
+      "ap_por_anio": {
+        "2021": 0.13517036643762048,
+        "2022": 0.022281639928698752,
+        "2023": 0.23141605992970585
+      },
+      "ap_media": 0.1296226887653417
+    },
+    {
+      "nombre": "Estacionalidad anual",
+      "variables": [
+        "seno_anual",
+        "coseno_anual"
+      ],
+      "C": 1,
+      "ap_por_anio": {
+        "2021": 0.12503002524116483,
+        "2022": 0.021330883853847724,
+        "2023": 0.2389996266881835
+      },
+      "ap_media": 0.12845351192773202
+    },
+    {
+      "nombre": "Estacionalidad anual",
+      "variables": [
+        "seno_anual",
+        "coseno_anual"
+      ],
+      "C": 0.1,
+      "ap_por_anio": {
+        "2021": 0.12479010695059921,
+        "2022": 0.021330883853847724,
+        "2023": 0.2389996266881835
+      },
+      "ap_media": 0.12837353916421015
+    },
+    {
+      "nombre": "Lluvia de 3 días y dos ciclos estacionales",
+      "variables": [
+        "precipitacion_previa_3d_mm",
+        "seno_anual",
+        "coseno_anual",
+        "seno_semestral",
+        "coseno_semestral"
+      ],
+      "C": 1,
+      "ap_por_anio": {
+        "2021": 0.1431418547346944,
+        "2022": 0.017208672086720868,
+        "2023": 0.22474522905393313
+      },
+      "ap_media": 0.12836525195844947
+    },
+    {
+      "nombre": "Lluvia de 1, 3 y 7 días y dos ciclos estacionales",
+      "variables": [
+        "precipitacion_previa_1d_mm",
+        "precipitacion_previa_3d_mm",
+        "precipitacion_dias_4_a_7_mm",
+        "seno_anual",
+        "coseno_anual",
+        "seno_semestral",
+        "coseno_semestral"
+      ],
+      "C": 0.1,
+      "ap_por_anio": {
+        "2021": 0.14803863831776207,
+        "2022": 0.017536475869809203,
+        "2023": 0.20719199788652484
+      },
+      "ap_media": 0.12425570402469871
+    },
+    {
+      "nombre": "Lluvia de 3 días, intensidad, días húmedos y estacionalidad anual",
+      "variables": [
+        "precipitacion_previa_3d_mm",
+        "maximo_previo_3d_mm",
+        "dias_previos_con_1mm",
+        "seno_anual",
+        "coseno_anual"
+      ],
+      "C": 1,
+      "ap_por_anio": {
+        "2021": 0.17136230580211287,
+        "2022": 0.01623062015503876,
+        "2023": 0.18513868247181994
+      },
+      "ap_media": 0.12424386947632386
+    },
+    {
+      "nombre": "Lluvia de 3 días y estacionalidad anual",
+      "variables": [
+        "precipitacion_previa_3d_mm",
+        "seno_anual",
+        "coseno_anual"
+      ],
+      "C": 1,
+      "ap_por_anio": {
+        "2021": 0.1564526369297372,
+        "2022": 0.015885899814471242,
+        "2023": 0.19989821756876922
+      },
+      "ap_media": 0.12407891810432589
+    },
+    {
+      "nombre": "Lluvia de 3 días, intensidad, días húmedos y estacionalidad anual",
+      "variables": [
+        "precipitacion_previa_3d_mm",
+        "maximo_previo_3d_mm",
+        "dias_previos_con_1mm",
+        "seno_anual",
+        "coseno_anual"
+      ],
+      "C": 0.1,
+      "ap_por_anio": {
+        "2021": 0.17439912667432042,
+        "2022": 0.0145224171539961,
+        "2023": 0.1820117165329855
+      },
+      "ap_media": 0.12364442012043401
+    },
+    {
+      "nombre": "Lluvia de 3 días y dos ciclos estacionales",
+      "variables": [
+        "precipitacion_previa_3d_mm",
+        "seno_anual",
+        "coseno_anual",
+        "seno_semestral",
+        "coseno_semestral"
+      ],
+      "C": 0.1,
+      "ap_por_anio": {
+        "2021": 0.14928497423987347,
+        "2022": 0.01701310737455316,
+        "2023": 0.20345146896926763
+      },
+      "ap_media": 0.12324985019456475
+    },
+    {
+      "nombre": "Lluvia de 1 y 3 días y estacionalidad anual",
+      "variables": [
+        "precipitacion_previa_1d_mm",
+        "precipitacion_previa_3d_mm",
+        "seno_anual",
+        "coseno_anual"
+      ],
+      "C": 1,
+      "ap_por_anio": {
+        "2021": 0.1481120116502395,
+        "2022": 0.015822059160742946,
+        "2023": 0.1986718018759026
+      },
+      "ap_media": 0.12086862422896168
+    },
+    {
+      "nombre": "Lluvia de 3 días y estacionalidad anual",
+      "variables": [
+        "precipitacion_previa_3d_mm",
+        "seno_anual",
+        "coseno_anual"
+      ],
+      "C": 0.1,
+      "ap_por_anio": {
+        "2021": 0.1664127973499122,
+        "2022": 0.014328951101863236,
+        "2023": 0.17873248556904883
+      },
+      "ap_media": 0.1198247446736081
+    },
+    {
+      "nombre": "Lluvia de 3 días, logaritmo de 7 días y estacionalidad anual",
+      "variables": [
+        "precipitacion_previa_3d_mm",
+        "log_precipitacion_previa_7d",
+        "seno_anual",
+        "coseno_anual"
+      ],
+      "C": 1,
+      "ap_por_anio": {
+        "2021": 0.1612082729288647,
+        "2022": 0.015885899814471242,
+        "2023": 0.1687429152956415
+      },
+      "ap_media": 0.1152790293463258
+    },
+    {
+      "nombre": "Lluvia de 1, 3 y 7 días y estacionalidad anual",
+      "variables": [
+        "precipitacion_previa_1d_mm",
+        "precipitacion_previa_3d_mm",
+        "precipitacion_dias_4_a_7_mm",
+        "seno_anual",
+        "coseno_anual"
+      ],
+      "C": 1,
+      "ap_por_anio": {
+        "2021": 0.1621875192840964,
+        "2022": 0.01597222222222222,
+        "2023": 0.16248881130489407
+      },
+      "ap_media": 0.11354951760373756
+    },
+    {
+      "nombre": "Lluvia de 3 y 7 días y estacionalidad anual",
+      "variables": [
+        "precipitacion_previa_3d_mm",
+        "precipitacion_dias_4_a_7_mm",
+        "seno_anual",
+        "coseno_anual"
+      ],
+      "C": 1,
+      "ap_por_anio": {
+        "2021": 0.16199450012565672,
+        "2022": 0.01597222222222222,
+        "2023": 0.1615982995371195
+      },
+      "ap_media": 0.11318834062833281
+    },
+    {
+      "nombre": "Lluvia de 1, 3 y 7 días y dos ciclos estacionales",
+      "variables": [
+        "precipitacion_previa_1d_mm",
+        "precipitacion_previa_3d_mm",
+        "precipitacion_dias_4_a_7_mm",
+        "seno_anual",
+        "coseno_anual",
+        "seno_semestral",
+        "coseno_semestral"
+      ],
+      "C": 1,
+      "ap_por_anio": {
+        "2021": 0.13848593171960683,
+        "2022": 0.01772546795235394,
+        "2023": 0.1605763004391671
+      },
+      "ap_media": 0.10559590003704263
+    },
+    {
+      "nombre": "Lluvia previa de 3 días",
+      "variables": [
+        "precipitacion_previa_3d_mm"
+      ],
+      "C": 0.1,
+      "ap_por_anio": {
+        "2021": 0.14261725038535994,
+        "2022": 0.009961104259557917,
+        "2023": 0.15283514277743349
+      },
+      "ap_media": 0.10180449914078378
+    },
+    {
+      "nombre": "Lluvia previa de 3 días",
+      "variables": [
+        "precipitacion_previa_3d_mm"
+      ],
+      "C": 1,
+      "ap_por_anio": {
+        "2021": 0.14261725038535994,
+        "2022": 0.009961104259557917,
+        "2023": 0.15283514277743349
+      },
+      "ap_media": 0.10180449914078378
+    }
+  ],
+  "probabilidad_constante_referencia": 0.04722792607802875,
+  "parametros": {
+    "intercepto": -4.340062516938307,
+    "coeficientes": {
+      "precipitacion_previa_1d_mm": 0.05563264681403229,
+      "precipitacion_previa_3d_mm": 0.018383404605990424,
+      "precipitacion_dias_4_a_7_mm": 0.014204485365915178,
+      "seno_anual": 0.8886230443272843,
+      "coseno_anual": 0.6251742227132142
+    }
+  }
+}
