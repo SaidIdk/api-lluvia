@@ -117,5 +117,10 @@ El análisis guardado, la evaluación y el simulador funcionan sin internet desp
 
 - `sinpad_huancavelica.csv` contiene los conteos por fecha extraídos de la copia limpia de **Emergencias Perú 2003–2025** en `auditoria_emergencias/fuente_limpia.pkl`. Se filtró el distrito `090101`, el peligro `LLUVIA INTENSA` y las fechas de 2020 a 2025. [Catálogo de INDECI](https://www.datosabiertos.gob.pe/dataset/emergencias-y-da%C3%B1os-nivel-nacional-por-departamento)
 - La precipitación es una estimación histórica ERA5 para el punto de referencia de la capital distrital, con fechas en `America/Lima`. [Documentación de Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) · [Ubicación según el INEI](https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1964/libro.pdf)
+- ---
+
+## Fuente de Datos Públicos (SINPAD)
+
+- **Portal Nacional de Datos Abiertos (INDECI - SINPAD):** [Consultar conjuntos de datos de emergencias SINPAD](https://www.datosabiertos.gob.pe/search/type/dataset?query=SINPAD&sort_by=changed&sort_order=DESC)
 
 La base, el script y la evaluación documentan las cinco primeras fases de CRISP-DM. El tablero local implementa la fase de despliegue.
