@@ -51,7 +51,7 @@ MEANINGS = {
                      "Coordinar con Defensa Civil y preparar la capacidad de respuesta."),
 }
 API_ERRORS = (OSError, HTTPException, KeyError, TypeError, ValueError)
-LOCAL_API = os.environ.get("API_URL", "http://127.0.0.1:8000").rstrip("/")
+LOCAL_API = os.environ.get("API_URL", "https://api-lluvia-x2s7.onrender.com").rstrip("/")
 API_COMMAND = "uvicorn api:app --reload"
 VARIABLE_NAMES = (RAIN_ONE, "precipitacion_previa_3d_mm", RAIN_OLDER)
 
